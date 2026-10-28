@@ -1,0 +1,32 @@
+{
+  "name": "easy-peasy-ai",
+  "version": "1.0.0",
+  "description": "Generate text with 200+ templates, create and edit images, make AI videos, synthesize speech and transcribe audio with your Easy-Peasy.AI account.",
+  "author": {
+    "name": "Easy-Peasy.AI",
+    "email": "support@easy-peasy.ai"
+  },
+  "homepage": "https://easy-peasy.ai/mcp",
+  "repository": "https://github.com/Easy-Peasy-AI/easy-peasy-mcp",
+  "license": "MIT",
+  "keywords": [
+    "image-generation",
+    "video-generation",
+    "text-to-speech",
+    "transcription",
+    "copywriting",
+    "content-creation"
+  ],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "EASY_PEASY_API_KEY": {
+        "type": "string",
+        "title": "Easy-Peasy.AI API key",
+        "description": "Create one at https://easy-peasy.ai/settings/api"
+      }
+    },
+    "required": ["EASY_PEASY_API_KEY"]
+  }
+}

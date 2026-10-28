@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.easy-peasy/mcp",
+  "title": "Easy-Peasy.AI",
+  "description": "Generate text, images, videos, speech and transcripts with your Easy-Peasy.AI account.",
+  "version": "1.3.2",
+  "websiteUrl": "https://easy-peasy.ai/mcp",
+  "repository": {
+    "url": "https://github.com/Easy-Peasy-AI/easy-peasy-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Easy-Peasy-AI/easy-peasy-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["1080x1080"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://easy-peasy.ai/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "Easy-Peasy.AI API key from https://easy-peasy.ai/settings/api",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

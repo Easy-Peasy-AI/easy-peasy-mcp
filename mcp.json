@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "easy-peasy": {
+      "url": "https://easy-peasy.ai/mcp",
+      "headers": {
+        "x-api-key": "${EASY_PEASY_API_KEY}"
+      }
+    }
+  }
+}
