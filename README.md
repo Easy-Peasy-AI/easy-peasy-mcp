@@ -4,6 +4,8 @@
 
 <h1 align="center">Easy-Peasy.AI MCP Server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-easy-peasy-ai-easy-peasy-mcp-9e27ade9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-easy-peasy-ai-easy-peasy-mcp-9e27ade9)
+
 <p align="center">
   Generate text, images, videos, speech and transcripts from any MCP client, on your Easy-Peasy.AI account.
 </p>
